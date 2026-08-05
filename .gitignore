@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Claude Code
+claude.md
+
+# Environment / secrets
+.env
+.env.*
+
+# Editors
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Thumbnails (Windows)
+Thumbs.db
