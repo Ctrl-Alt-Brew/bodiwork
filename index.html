@@ -91,6 +91,12 @@
         vertical-align: baseline;
       }
 
+      .logo {
+        max-width: 100%;
+        height: auto;
+        width: clamp(14rem, 80vw, 50rem);
+      }
+
       .midline {
         width: 1px;
         height: clamp(2.5rem, 8vh, 4.5rem);
@@ -846,7 +852,9 @@
     </style>
   </head>
   <body>
-    <h1 class="mark">BOD<span class="i">i</span>WORK</h1>
+    <h1 class="mark">
+      <img src="/logo.png" class="logo" alt="BODiWORK" />
+    </h1>
 
     <p class="foot" style="margin-top: 0">Opening soon</p>
 
